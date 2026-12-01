@@ -1,0 +1,29 @@
+{
+  "product": {
+    "startup_name": "StudyFlow AI",
+    "description": "Aplicación de inteligencia artificial que ayuda a estudiantes a organizar tareas, resumir documentos, planificar su trabajo académico y mejorar su productividad.",
+    "problem": "Los estudiantes pierden tiempo organizando tareas, resumiendo apuntes y planificando entregas en múltiples herramientas.",
+    "value_proposition": "Centraliza planificación, resumen con IA y seguimiento académico en una sola plataforma fácil de usar.",
+    "target_audience": "Estudiantes universitarios y de formación profesional, entre 18 y 30 años.",
+    "product_type": "SaaS B2C / EdTech",
+    "sector": "EdTech / Productividad",
+    "country": "España",
+    "main_features": "Planificador automático, resúmenes de documentos con IA, recordatorios, seguimiento de tareas, panel de progreso, integración con calendario.",
+    "differentiation": "Combina organización académica y asistencia IA en un flujo simple, con enfoque específico en estudiantes."
+  },
+  "financial": {
+    "fixed_monthly_costs": 2500,
+    "variable_cost_per_user": 0.8,
+    "variable_cost_per_use": 0.03,
+    "potential_customers": 2000,
+    "active_users": 800,
+    "avg_uses_per_user": 25,
+    "subscription_price": 9.99,
+    "price_per_use": 0.25,
+    "premium_price": 7.99,
+    "freemium_conversion_rate": 6,
+    "free_users_planned": 1200,
+    "paid_users_planned": 72,
+    "other_costs": 300
+  }
+}

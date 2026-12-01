@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "20261201T160854Z",
+  "event_type": "qa_interaction",
+  "payload": {
+    "question": "para que quiero el modelo freemium si pierdo mucho dinero?",
+    "answer": "Con los datos actuales, el modelo con mayor beneficio estimado es Suscripción fija (4552.0). La recomendación del agente es Suscripción fija. Puedo explicar riesgos, comparar modelos o simular cambios de precio."
+  }
+}

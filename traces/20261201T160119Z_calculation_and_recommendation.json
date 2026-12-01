@@ -1,0 +1,372 @@
+{
+  "timestamp_utc": "20261201T160119Z",
+  "event_type": "calculation_and_recommendation",
+  "payload": {
+    "input": {
+      "product": {
+        "startup_name": "StudyFlow AI",
+        "description": "Aplicación de inteligencia artificial que ayuda a estudiantes a organizar tareas, resumir documentos, planificar su trabajo académico y mejorar su productividad.",
+        "problem": "Los estudiantes pierden tiempo organizando tareas, resumiendo apuntes y planificando entregas en múltiples herramientas.",
+        "value_proposition": "Centraliza planificación, resumen con IA y seguimiento académico en una sola plataforma fácil de usar.",
+        "target_audience": "Estudiantes universitarios y de formación profesional, entre 18 y 30 años.",
+        "product_type": "SaaS B2C / EdTech",
+        "sector": "EdTech / Productividad",
+        "country": "España",
+        "main_features": "Planificador automático, resúmenes de documentos con IA, recordatorios, seguimiento de tareas, panel de progreso, integración con calendario.",
+        "differentiation": "Combina organización académica y asistencia IA en un flujo simple, con enfoque específico en estudiantes."
+      },
+      "financial": {
+        "fixed_monthly_costs": 2500.0,
+        "variable_cost_per_user": 0.8,
+        "variable_cost_per_use": 0.03,
+        "potential_customers": 2000,
+        "active_users": 800,
+        "avg_uses_per_user": 25.0,
+        "subscription_price": 9.99,
+        "price_per_use": 0.25,
+        "premium_price": 7.99,
+        "freemium_conversion_rate": 6.0,
+        "free_users_planned": 1200,
+        "paid_users_planned": 72,
+        "other_costs": 300.0
+      }
+    },
+    "results": {
+      "suscripcion": {
+        "model_key": "suscripcion",
+        "label": "Suscripción fija",
+        "revenue": 7992.0,
+        "variable_costs": 640.0,
+        "fixed_costs": 2800.0,
+        "total_costs": 3440.0,
+        "profit": 4552.0,
+        "margin_pct": 56.96,
+        "break_even": 305,
+        "break_even_unit": "clientes/mes",
+        "assumptions": [
+          "Se usan usuarios activos estimados como suscriptores base."
+        ],
+        "advantages": [
+          "Ingresos predecibles y recurrentes.",
+          "Favorece retención y relación a largo plazo.",
+          "Simplifica la previsión financiera."
+        ],
+        "disadvantages": [
+          "Puede ser una barrera para usuarios sensibles al precio.",
+          "Exige entrega de valor constante para evitar cancelaciones.",
+          "Difícil captar usuarios que solo necesitan uso ocasional."
+        ],
+        "risks": [
+          "Churn elevado si el valor percibido baja.",
+          "Precio alto reduce adopción; precio bajo compromete margen."
+        ],
+        "details": {
+          "subscribers": 800,
+          "price": 9.99,
+          "contribution_per_user": 9.19
+        },
+        "sensitivity": [
+          {
+            "escenario": "Precio -20%",
+            "precio": 7.99,
+            "ingresos": 6392.0,
+            "beneficio": 2952.0,
+            "margen_pct": 46.18,
+            "punto_equilibrio": 390
+          },
+          {
+            "escenario": "Precio -10%",
+            "precio": 8.99,
+            "ingresos": 7192.0,
+            "beneficio": 3752.0,
+            "margen_pct": 52.17,
+            "punto_equilibrio": 342
+          },
+          {
+            "escenario": "Precio +0%",
+            "precio": 9.99,
+            "ingresos": 7992.0,
+            "beneficio": 4552.0,
+            "margen_pct": 56.96,
+            "punto_equilibrio": 305
+          },
+          {
+            "escenario": "Precio +10%",
+            "precio": 10.99,
+            "ingresos": 8792.0,
+            "beneficio": 5352.0,
+            "margen_pct": 60.87,
+            "punto_equilibrio": 275
+          },
+          {
+            "escenario": "Precio +20%",
+            "precio": 11.99,
+            "ingresos": 9592.0,
+            "beneficio": 6152.0,
+            "margen_pct": 64.14,
+            "punto_equilibrio": 251
+          }
+        ],
+        "warnings": []
+      },
+      "pago_por_uso": {
+        "model_key": "pago_por_uso",
+        "label": "Pago por uso",
+        "revenue": 5000.0,
+        "variable_costs": 1240.0,
+        "fixed_costs": 2800.0,
+        "total_costs": 4040.0,
+        "profit": 960.0,
+        "margin_pct": 19.2,
+        "break_even": 15637,
+        "break_even_unit": "usos/mes",
+        "assumptions": [
+          "Usos estimados = usuarios activos × usos medios por usuario.",
+          "Se incluye coste variable por usuario activo además del coste por uso."
+        ],
+        "advantages": [
+          "Baja barrera de entrada para nuevos usuarios.",
+          "El precio se alinea con el uso real.",
+          "Puede atraer clientes ocasionales."
+        ],
+        "disadvantages": [
+          "Ingresos difíciles de predecir.",
+          "Usuarios intensivos pueden percibir coste elevado.",
+          "Requiere medir el uso con precisión."
+        ],
+        "risks": [
+          "Caídas de uso afectan ingresos rápidamente.",
+          "Costes por uso mal estimados erosionan margen."
+        ],
+        "details": {
+          "active_users": 800,
+          "avg_uses_per_user": 25.0,
+          "estimated_uses": 20000.0,
+          "contribution_per_use": 0.22,
+          "user_variable_costs": 640.0
+        },
+        "sensitivity": [
+          {
+            "escenario": "Uso 50%",
+            "usos": 10000.0,
+            "ingresos": 2500.0,
+            "beneficio": -1240.0,
+            "margen_pct": -49.6
+          },
+          {
+            "escenario": "Uso 75%",
+            "usos": 15000.0,
+            "ingresos": 3750.0,
+            "beneficio": -140.0,
+            "margen_pct": -3.73
+          },
+          {
+            "escenario": "Uso 100%",
+            "usos": 20000.0,
+            "ingresos": 5000.0,
+            "beneficio": 960.0,
+            "margen_pct": 19.2
+          },
+          {
+            "escenario": "Uso 125%",
+            "usos": 25000.0,
+            "ingresos": 6250.0,
+            "beneficio": 2060.0,
+            "margen_pct": 32.96
+          },
+          {
+            "escenario": "Uso 150%",
+            "usos": 30000.0,
+            "ingresos": 7500.0,
+            "beneficio": 3160.0,
+            "margen_pct": 42.13
+          }
+        ],
+        "warnings": []
+      },
+      "freemium": {
+        "model_key": "freemium",
+        "label": "Freemium",
+        "revenue": 575.28,
+        "variable_costs": 1017.6,
+        "fixed_costs": 2800.0,
+        "total_costs": 3817.6,
+        "profit": -3242.32,
+        "margin_pct": -563.61,
+        "break_even": 523,
+        "break_even_unit": "usuarios de pago/mes",
+        "assumptions": [
+          "Se usan usuarios gratuitos/pago planificados; la tasa de conversión se usa en sensibilidad.",
+          "Los usuarios gratuitos generan coste variable pero no ingresos directos."
+        ],
+        "advantages": [
+          "Facilita adquisición y prueba del producto.",
+          "Permite crear base de usuarios y boca a boca.",
+          "Segmenta valor entre gratis y premium."
+        ],
+        "disadvantages": [
+          "Los usuarios gratuitos generan coste.",
+          "La conversión a pago puede ser baja.",
+          "Requiere diseñar bien el límite gratis/premium."
+        ],
+        "risks": [
+          "Conversión insuficiente para cubrir costes.",
+          "Demasiado valor gratis reduce incentivo a pagar."
+        ],
+        "details": {
+          "free_users": 1200,
+          "paid_users": 72,
+          "conversion_rate_pct": 6.0,
+          "contribution_per_paid_user": 7.19,
+          "total_users": 1272
+        },
+        "sensitivity": [
+          {
+            "escenario": "Conversión 0%",
+            "usuarios_pago": 0,
+            "usuarios_gratis": 1272,
+            "ingresos": 0.0,
+            "beneficio": -3817.6,
+            "margen_pct": "No calculable con los datos actuales"
+          },
+          {
+            "escenario": "Conversión 2%",
+            "usuarios_pago": 25,
+            "usuarios_gratis": 1247,
+            "ingresos": 199.75,
+            "beneficio": -3617.85,
+            "margen_pct": -1811.19
+          },
+          {
+            "escenario": "Conversión 5%",
+            "usuarios_pago": 64,
+            "usuarios_gratis": 1208,
+            "ingresos": 511.36,
+            "beneficio": -3306.24,
+            "margen_pct": -646.56
+          },
+          {
+            "escenario": "Conversión 10%",
+            "usuarios_pago": 127,
+            "usuarios_gratis": 1145,
+            "ingresos": 1014.73,
+            "beneficio": -2802.87,
+            "margen_pct": -276.22
+          },
+          {
+            "escenario": "Conversión 15%",
+            "usuarios_pago": 191,
+            "usuarios_gratis": 1081,
+            "ingresos": 1526.09,
+            "beneficio": -2291.51,
+            "margen_pct": -150.16
+          },
+          {
+            "escenario": "Conversión 25%",
+            "usuarios_pago": 318,
+            "usuarios_gratis": 954,
+            "ingresos": 2540.82,
+            "beneficio": -1276.78,
+            "margen_pct": -50.25
+          }
+        ],
+        "warnings": []
+      }
+    },
+    "recommendation": {
+      "recommended_model": "suscripcion",
+      "recommended_label": "Suscripción fija",
+      "scores": {
+        "suscripcion": 2.5696,
+        "pago_por_uso": 1.2703031746194664,
+        "freemium": -1.8
+      },
+      "ranking": [
+        {
+          "model": "suscripcion",
+          "label": "Suscripción fija",
+          "score": 2.57
+        },
+        {
+          "model": "pago_por_uso",
+          "label": "Pago por uso",
+          "score": 1.27
+        },
+        {
+          "model": "freemium",
+          "label": "Freemium",
+          "score": -1.8
+        }
+      ],
+      "why": [
+        "Obtiene la mejor puntuación global (2.57) combinando viabilidad financiera y ajuste con personas.",
+        "Beneficio estimado: 4552.00 € con margen 56.96.",
+        "Punto de equilibrio: 305 clientes/mes."
+      ],
+      "persona_votes": {},
+      "risks": [
+        "Suscripción fija: Churn elevado si el valor percibido baja.",
+        "Suscripción fija: Precio alto reduce adopción; precio bajo compromete margen.",
+        "Pago por uso: Caídas de uso afectan ingresos rápidamente.",
+        "Pago por uso: Costes por uso mal estimados erosionan margen.",
+        "Freemium: Conversión insuficiente para cubrir costes.",
+        "Freemium: Demasiado valor gratis reduce incentivo a pagar."
+      ],
+      "assumptions": [
+        "Suscripción fija: Se usan usuarios activos estimados como suscriptores base.",
+        "Pago por uso: Usos estimados = usuarios activos × usos medios por usuario.",
+        "Pago por uso: Se incluye coste variable por usuario activo además del coste por uso.",
+        "Freemium: Se usan usuarios gratuitos/pago planificados; la tasa de conversión se usa en sensibilidad.",
+        "Freemium: Los usuarios gratuitos generan coste variable pero no ingresos directos."
+      ],
+      "limitations": [
+        "Las simulaciones de personas son hipotéticas y no sustituyen investigación real.",
+        "Los resultados dependen de la calidad de los datos introducidos.",
+        "No se garantiza rentabilidad ni éxito comercial."
+      ],
+      "what_to_validate": [
+        "Entrevistar clientes reales para validar disposición a pagar.",
+        "Probar precios con experimentos A/B o pilotos controlados.",
+        "Medir costes reales por usuario/uso y tasa de conversión.",
+        "Revisar churn, retención y percepción de valor tras uso real."
+      ],
+      "nlp_signals": {
+        "features_detected": [
+          "automatizacion",
+          "soporte",
+          "integracion",
+          "innovacion"
+        ],
+        "audience_hints": {
+          "price_sensitive": true,
+          "enterprise": true,
+          "early_adopter": true
+        },
+        "summary": {
+          "startup": "StudyFlow AI",
+          "problem": "Los estudiantes pierden tiempo organizando tareas, resumiendo apuntes y planificando entregas en múltiples herramientas.",
+          "value_proposition": "Centraliza planificación, resumen con IA y seguimiento académico en una sola plataforma fácil de usar."
+        }
+      },
+      "disclaimer": "Recomendación orientativa basada en datos introducidos, cálculos deterministas y simulaciones hipotéticas. La decisión final corresponde al fundador.",
+      "llm_summary": null,
+      "mode": "llm_free",
+      "llm_status": {
+        "enabled": true,
+        "has_api_key": true,
+        "model": "meta-llama/llama-3.3-8b-instruct:free",
+        "model_is_free": true,
+        "available": true,
+        "base_url": "https://openrouter.ai/api/v1"
+      }
+    },
+    "checkpoint": {
+      "ai_recommended_model": "suscripcion",
+      "selected_model": null,
+      "decision_status": "pending",
+      "founder_comment": "",
+      "modified_inputs": {},
+      "confirmed_at_utc": null
+    }
+  }
+}
