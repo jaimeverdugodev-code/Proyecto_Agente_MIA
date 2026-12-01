@@ -100,7 +100,7 @@ El diagrama fuente estÃ¡ en `docs/arquitectura.md` (Mermaid). Resumen del fluj
 
 ```mermaid
 flowchart LR
-    U[Usuario] --> UI[Flask + HTML/CSS/JS UI]
+    U[Usuario] --> UI[Streamlit UI]
     UI --> IN[Inputs/ValidaciÃ³n]
     IN --> CALC[CÃ¡lculos deterministas Python]
     CALC --> CMP[Comparativa/Escenarios]
@@ -119,7 +119,7 @@ flowchart LR
 ```
 
 ### Componentes y flujo de datos
-- **UI Flask + HTML/CSS/JS:** recoge inputs, muestra resultados, grÃ¡ficos, personas, recomendaciÃ³n y checkpoint.
+- **UI Streamlit:** recoge inputs, muestra resultados, grÃ¡ficos, personas, recomendaciÃ³n y checkpoint.
 - **ValidaciÃ³n:** normaliza tipos, rangos y errores.
 - **Motor determinista:** calcula mÃ©tricas A/B/C.
 - **PLN/Agente:** interpreta texto, clasifica, genera simulaciones/recomendaciones y responde Q&A.
@@ -132,7 +132,7 @@ flowchart LR
 | TecnologÃ­a | Uso | Licencia/coste |
 |---|---|---|
 | Python 3.14 (compatible 3.10+) | LÃ³gica principal | Gratuito |
-| Flask + HTML/CSS/JS | Interfaz web | Gratuito |
+| Streamlit | Interfaz web | Gratuito |
 | Pandas | Tablas/comparativas | Gratuito |
 | Plotly | GrÃ¡ficos interactivos | Gratuito |
 | Requests | Llamadas HTTP a OpenRouter | Gratuito |
@@ -196,7 +196,7 @@ Resultado real: **20 passed in 1.19s**.
 
 ### Pruebas funcionales ejecutadas
 - `python scripts/smoke_test.py` â†’ `SMOKE_OK TRACE=C:\...\traces\20261201T152754Z_smoke_test.json`.
-- `Flask + HTML/CSS/JS run app.py --server.headless true --server.port 8502` + `curl -I http://127.0.0.1:8502` â†’ `HTTP/1.1 200 OK`.
+- `Streamlit run app.py --server.headless true --server.port 8502` + `curl -I http://127.0.0.1:8502` â†’ `HTTP/1.1 200 OK`.
 - EjecuciÃ³n Task A/B/C: trazas reales generadas en `traces/demo/`.
 
 ### Casos lÃ­mite considerados
@@ -260,4 +260,5 @@ Pricing War-Gamer cumple el objetivo de proporcionar una herramienta gratuita pa
 - `traces/demo/20261201T152729Z_task_a_comparador.json`
 - `traces/demo/20261201T152730Z_task_b_personas.json`
 - `traces/demo/20261201T152730Z_task_c_recomendacion_checkpoint.json`
+
 

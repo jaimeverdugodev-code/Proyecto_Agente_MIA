@@ -14,7 +14,7 @@ Los emprendedores suelen definir precios con poca informaciÃ³n, sin comparar m
 
 ## TecnologÃ­as
 - Python 3.10+ (probado en Python 3.14)
-- Flask + HTML/CSS/JS (UI)
+- Streamlit (UI)
 - Pandas / Plotly (tablas y grÃ¡ficos)
 - Requests (cliente OpenRouter opcional)
 - Pytest (tests)
@@ -22,7 +22,7 @@ Los emprendedores suelen definir precios con poca informaciÃ³n, sin comparar m
 
 ## Arquitectura
 ```text
-Usuario -> UI HTML/Flask -> ValidaciÃ³n de inputs
+Usuario -> UI Streamlit -> ValidaciÃ³n de inputs
   -> Motor determinista Python (A/B/C) -> Escenarios/grÃ¡ficos
   -> Capa PLN/Agente (extracciÃ³n, clasificaciÃ³n, NLG, Q&A)
       -> LLM OpenRouter :free (opcional) o fallback local
@@ -59,7 +59,7 @@ Variables en `.env.example`:
 
 ## EjecuciÃ³n
 ```bash
-python app.py
+streamlit run app.py
 ```
 PowerShell:
 ```powershell
@@ -112,7 +112,7 @@ Se han utilizado herramientas de IA para asistir en el desarrollo. Completar la 
 ```text
 app.py
 src/            # lÃ³gica: cÃ¡lculos, PLN, personas, agente, trazas, reporte
-templates/ y static/ # UI HTML/CSS/JS
+ui/             # layout/estilos Streamlit
 data/           # demo StudyFlow AI
 tests/          # pytest
 scripts/        # ejecuciÃ³n, smoke, tareas A/B/C
@@ -122,11 +122,12 @@ assets/         # recursos
 ```
 
 ## Estado real del proyecto
-- AplicaciÃ³n funcional localmente: **sÃ­** (verificado con smoke test HTTP Flask).
+- AplicaciÃ³n funcional localmente: **sÃ­** (verificado con smoke test Streamlit).
 - Tests automatizados: **20 passed** (pytest).
 - Trazas reales tareas A/B/C: **generadas** en `traces/demo/`.
 - API LLM gratuita: **opcional**; fallback local verificado.
 - Despliegue pÃºblico: **no realizado** en este entorno.
 - EnvÃ­o a Devpost: **no realizado**. Requiere acciÃ³n manual del equipo.
+
 
 

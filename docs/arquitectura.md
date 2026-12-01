@@ -4,7 +4,7 @@
 
 ```mermaid
 flowchart TD
-    U[Fundador / Usuario] --> UI[Interfaz web HTML/CSS/JS + Flask\nDashboard, Config, Pricing, Personas, RecomendaciÃ³n, Checkpoint, Informe, Trazas]
+    U[Fundador / Usuario] --> UI[Interfaz Streamlit\nDashboard, Config, Pricing, Personas, RecomendaciÃ³n, Checkpoint, Informe, Trazas]
     UI --> VAL[ValidaciÃ³n y normalizaciÃ³n\nsrc/validation.py]
     VAL --> CALC[Motor determinista Python\nsrc/calculations.py\nSuscripciÃ³n / Pago por uso / Freemium]
     CALC --> SCN[Escenarios y comparativa\nsrc/scenarios.py]
@@ -49,3 +49,4 @@ flowchart TD
 6. El agente combina resultados y personas para generar recomendaciÃ³n, riesgos y preguntas.
 7. El usuario revisa, modifica o rechaza y **confirma explÃ­citamente** en Human Checkpoint.
 8. Se genera informe y se registra traza JSON sin secretos.
+
